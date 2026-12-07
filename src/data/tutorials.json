@@ -1,0 +1,78 @@
+[
+  {
+    "id": "TUT-001",
+    "title": "Right Tree, Right Place: Choosing the Perfect Spot",
+    "subtitle": "Essential site assessment guide for suburban gardens",
+    "duration": "6 mins",
+    "details": "Choosing the right planting location ensures healthy root development and avoids utility interference. Learn how to assess sunlight exposure, drainage patterns, wind corridors, and soil depth before digging.",
+    "likes": 128,
+    "comments": [
+      {
+        "author": "Mark Grant",
+        "date": "2026-08-10",
+        "rating": 5,
+        "content": "Very clear instructions on assessing setback distances from fence lines and underground cables."
+      },
+      {
+        "author": "Emma Watson",
+        "date": "2026-08-14",
+        "rating": 5,
+        "content": "Helped me choose the sunniest corner in my Melbourne backyard for our new Wattle!"
+      }
+    ]
+  },
+  {
+    "id": "TUT-002",
+    "title": "How to Plant Your First Native Tree",
+    "subtitle": "Step-by-step practical planting methodology",
+    "duration": "8 mins",
+    "details": "Follow our comprehensive walkthrough from preparing the hole twice as wide as the root ball to gentle root teasing, backfilling with native organic matter, creating water wells, and installing protective tree guards.",
+    "likes": 245,
+    "comments": [
+      {
+        "author": "Ethan Chen",
+        "date": "2026-08-15",
+        "rating": 5,
+        "content": "Great recap of what we practiced at the Yarra River planting event last weekend."
+      },
+      {
+        "author": "Sarah Mitchell",
+        "date": "2026-08-17",
+        "rating": 4,
+        "content": "Showed this step-by-step guide to my science class before our community field day. Highly recommended!"
+      }
+    ]
+  },
+  {
+    "id": "TUT-003",
+    "title": "Soil Prep Guide: The Secret to a Thriving Garden",
+    "subtitle": "Optimizing Melbourne clay and sandy soils for native flora",
+    "duration": "7 mins",
+    "details": "Melbourne soils vary significantly from heavy basalt clays in the west to sandy loams in the southeast. Discover how applying gypsum, compost, and coarse organic mulch boosts microbial activity without overloading phosphorus.",
+    "likes": 96,
+    "comments": [
+      {
+        "author": "David Lin",
+        "date": "2026-08-18",
+        "rating": 5,
+        "content": "The tip about avoiding high-phosphorus fertilizers for Banksia species was a lifesaver."
+      }
+    ]
+  },
+  {
+    "id": "TUT-004",
+    "title": "Watering & Aftercare in Australian Summers",
+    "subtitle": "Smart water conservation and sapling protection techniques",
+    "duration": "5 mins",
+    "details": "Keep young saplings hydrated through hot summer months with deep weekly watering, slow-release water bags, and organic eucalyptus mulch layers.",
+    "likes": 84,
+    "comments": [
+      {
+        "author": "Liam Kelly",
+        "date": "2026-08-19",
+        "rating": 4,
+        "content": "Simple yet essential maintenance checklist for first-year trees."
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TREE-001",
+    "name": "River Red Gum",
+    "botanicalName": "Eucalyptus camaldulensis",
+    "price": 50,
+    "matureHeight": "20 - 35m",
+    "co2Offset": "22 kg/year",
+    "description": "An iconic Australian native tree known for its grand canopy, smooth mottled bark, and vital role in supporting local bird species and koala habitats across Victoria.",
+    "image": "river-red-gum.jpg"
+  },
+  {
+    "id": "TREE-002",
+    "name": "Golden Wattle",
+    "botanicalName": "Acacia pycnantha",
+    "price": 70,
+    "matureHeight": "4 - 8m",
+    "co2Offset": "15 kg/year",
+    "description": "Australia's national floral emblem. Produces fragrant golden-yellow blossom clusters in late winter and spring, providing abundant nectar for native bees and pollinators.",
+    "image": "golden-wattle.jpg"
+  },
+  {
+    "id": "TREE-003",
+    "name": "Coast Banksia",
+    "botanicalName": "Banksia integrifolia",
+    "price": 50,
+    "matureHeight": "10 - 15m",
+    "co2Offset": "18 kg/year",
+    "description": "A hardy evergreen coastal native featuring distinctive cylindrical pale-yellow flower spikes and dark green leaves with silvery-white undersides.",
+    "image": "coast-banksia.jpg"
+  },
+  {
+    "id": "TREE-004",
+    "name": "Silver Banksia",
+    "botanicalName": "Banksia marginata",
+    "price": 45,
+    "matureHeight": "5 - 10m",
+    "co2Offset": "14 kg/year",
+    "description": "An adaptable Melbourne indigenous species that thrives in various soil types and provides winter nectar for honeyeaters and pygmy possums.",
+    "image": "silver-banksia.jpg"
+  }
+]

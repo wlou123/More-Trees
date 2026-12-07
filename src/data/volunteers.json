@@ -1,0 +1,32 @@
+[
+  {
+    "id": "REG-1724128000",
+    "registeredAt": "2026-08-18T10:30:00.000Z",
+    "firstName": "Ethan",
+    "lastName": "Chen",
+    "fullName": "Ethan Chen",
+    "email": "ethanchen@student.monash.edu",
+    "phoneNumber": "0412345678",
+    "dateOfBirth": "2002-04-15",
+    "eventId": "EVT-001",
+    "eventName": "Yarra River Native Re-vegetation",
+    "eventDate": "2026-09-12",
+    "eventLocation": "Burnley Park, Yarra River Corridor, Burnley, VIC",
+    "status": "Confirmed"
+  },
+  {
+    "id": "REG-1724128001",
+    "registeredAt": "2026-08-19T14:15:00.000Z",
+    "firstName": "Sarah",
+    "lastName": "Mitchell",
+    "fullName": "Sarah Mitchell",
+    "email": "sarahmitchell@elwoodsc.vic.edu.au",
+    "phoneNumber": "0488765432",
+    "dateOfBirth": "1992-07-22",
+    "eventId": "EVT-002",
+    "eventName": "Merri Creek Urban Wildlife Corridor",
+    "eventDate": "2026-09-19",
+    "eventLocation": "Merri Park Ecological Reserve, Northcote, VIC",
+    "status": "Confirmed"
+  }
+]

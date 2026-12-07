@@ -1,0 +1,54 @@
+[
+  {
+    "id": "EVT-001",
+    "name": "Yarra River Native Re-vegetation",
+    "date": "2026-11-07",
+    "time": "09:00 AM - 01:00 PM",
+    "location": "Burnley Park, Yarra River Corridor",
+    "suburb": "Burnley, VIC",
+    "address": "150 Yarra Boulevard, Burnley VIC 3121",
+    "coordinates": [145.01489, -37.82499],
+    "spotsLeft": 18,
+    "difficulty": "Medium",
+    "description": "Planting River Red Gums and riparian shrubs along the Yarra River bank to restore critical wildlife habitats and stabilize erosion."
+  },
+  {
+    "id": "EVT-002",
+    "name": "Merri Creek Urban Wildlife Corridor",
+    "date": "2026-11-14",
+    "time": "10:00 AM - 02:00 PM",
+    "location": "Merri Park Ecological Reserve",
+    "suburb": "Northcote, VIC",
+    "address": "33 St Georges Road, Northcote VIC 3070",
+    "coordinates": [144.9868, -37.7718],
+    "spotsLeft": 25,
+    "difficulty": "Easy",
+    "description": "Fostering biodiversity by planting native understorey species, wattles, and grasses for indigenous pollinator conservation."
+  },
+  {
+    "id": "EVT-003",
+    "name": "Royal Park Canopy Expansion Project",
+    "date": "2026-11-21",
+    "time": "08:30 AM - 12:30 PM",
+    "location": "Royal Park North Wetlands",
+    "suburb": "Parkville, VIC",
+    "address": "Trin Warren Tam-boore Wetlands, Parkville VIC 3052",
+    "coordinates": [144.94532, -37.78172],
+    "spotsLeft": 12,
+    "difficulty": "Easy",
+    "description": "Community tree planting to expand tree canopy cover, mitigate urban heat islands, and provide food sources for native birds."
+  },
+  {
+    "id": "EVT-004",
+    "name": "Maribyrnong Biodiversity Restoration",
+    "date": "2026-11-28",
+    "time": "09:30 AM - 01:30 PM",
+    "location": "Pipemakers Park",
+    "suburb": "Maribyrnong, VIC",
+    "address": "2 Van Ness Avenue, Maribyrnong VIC 3032",
+    "coordinates": [144.894287, -37.776823],
+    "spotsLeft": 30,
+    "difficulty": "Hard",
+    "description": "Restoring indigenous flora across vulnerable urban creek corridors in Melbourne's western suburbs."
+  }
+]

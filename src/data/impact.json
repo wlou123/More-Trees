@@ -1,0 +1,48 @@
+{
+  "metrics": [
+    {
+      "id": "STAT-1",
+      "value": "18,450+",
+      "label": "Native Trees Planted",
+      "description": "Planted across Melbourne urban areas and riparian corridors."
+    },
+    {
+      "id": "STAT-2",
+      "value": "3,200+",
+      "label": "Active Community Volunteers",
+      "description": "Engaged individuals, students, and local organizations."
+    },
+    {
+      "id": "STAT-3",
+      "value": "410 Tonnes",
+      "label": "Estimated CO2 Sequestered",
+      "description": "Long-term carbon capture contributing to climate resilience."
+    },
+    {
+      "id": "STAT-4",
+      "value": "45+",
+      "label": "Ecological Restoration Sites",
+      "description": "Dedicated biodiversity corridors across Victoria."
+    }
+  ],
+  "impactCards": [
+    {
+      "id": "IMP-1",
+      "title": "Support Biodiversity",
+      "icon": "bi-flower1",
+      "description": "Restoring native habitats for indigenous birds, pollinators, and wildlife across Greater Melbourne."
+    },
+    {
+      "id": "IMP-2",
+      "title": "Combat Climate Change",
+      "icon": "bi-globe-americas",
+      "description": "Mitigating the urban heat island effect, capturing carbon, and cooling vulnerable local neighborhoods."
+    },
+    {
+      "id": "IMP-3",
+      "title": "Beautify Neighborhoods",
+      "icon": "bi-tree-fill",
+      "description": "Transforming public parks, nature strips, and residential areas into vibrant, lush green community spaces."
+    }
+  ]
+}

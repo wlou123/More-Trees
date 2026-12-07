@@ -1,0 +1,20 @@
+[
+  {
+    "id": "USR-001",
+    "firstName": "Admin",
+    "lastName": "Coordinator",
+    "fullName": "Admin Coordinator",
+    "email": "admin@moretrees.org.au",
+    "role": "admin",
+    "createdAt": "2026-08-01T09:00:00.000Z"
+  },
+  {
+    "id": "USR-002",
+    "firstName": "Sarah",
+    "lastName": "Mitchell",
+    "fullName": "Sarah Mitchell",
+    "email": "volunteer@moretrees.org.au",
+    "role": "volunteer",
+    "createdAt": "2026-08-15T14:30:00.000Z"
+  }
+]
